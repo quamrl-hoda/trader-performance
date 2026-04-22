@@ -27,6 +27,11 @@ The analysis covers **211,218 trades** from **32 unique traders** over the perio
 
 ## Datasets
 
+> **Download:** The raw datasets used in this project are available on Google Drive:
+> [**Dataset Folder (Google Drive)**](https://drive.google.com/drive/u/0/folders/1B_mDzUGHIbFc4iKDOk4Cx2btLDbvFH7i)
+>
+> The folder contains both CSV files (`historical_data.csv` and `fear_greed_index.csv`). Download them and place them in the project root directory before running the analysis script. These files are excluded from the repository via `.gitignore` due to their large size (~47 MB combined).
+
 ### 1. Bitcoin Fear & Greed Index (`fear_greed_index.csv`)
 
 | Column | Description |
